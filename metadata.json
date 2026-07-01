@@ -1,0 +1,6 @@
+{
+  "name": "Android Video Player Simulator",
+  "description": "A high-fidelity Material Design 3 Android video player simulator built with React, styled in Jetpack Compose aesthetics. Scans local videos, simulates ExoPlayer with gesture controls, playlists, favorites, history, and Picture-in-Picture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
